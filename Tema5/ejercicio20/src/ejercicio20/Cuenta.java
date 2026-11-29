@@ -57,6 +57,7 @@ public class Cuenta {
     
     
     //toString
+    @Override
     public String toString(){
         return "Saldo: " + this.saldo;
     }

@@ -82,6 +82,7 @@ public class Ejercicio20 {
                 break;
             case 6: 
                 System.out.println("Salimos de menu!! Adios!");
+                break;
             default:
                 System.out.println("Por favor entra un numero entre 1 y 6.");
                 
