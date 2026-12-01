@@ -88,8 +88,13 @@ public class Ejercicio21 {
                 break;
 
             case 5:
-                System.out.println("Mostramos tu cuenta:");
-                System.out.println(cuentaClave.toString());
+                if(esCreado){
+                    System.out.println("Mostramos tu cuenta:");
+                    System.out.println(cuentaClave.toString());
+                  
+                }else{
+                    System.out.println("Cuenta no esta creado.");
+                }
                 break;
             case 6:
                 System.out.println("Salimos de menu!! Adios!");
