@@ -56,8 +56,8 @@ public class Fecha {
     
     //metodo mostrarConFormato con formato dd/mm/aaaa.  
     
-    public void mostrarConFormato(){
-        System.out.println(this.dia+"/" + this.mes + "/" + this.anio);
+    public String mostrarConFormato(){
+        return this.dia + "/" + this.mes + "/" + this.anio;
     }
             
     @Override

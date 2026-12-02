@@ -41,6 +41,14 @@ public class Examen {
         this.aula = aula;
     }
     
+    public void setFecha(Fecha fecha){
+        this.fecha = fecha;
+    }
+    
+    public void setHora(Hora hora){
+        this.hora = hora;
+    }
+    
     public String getNombreAsignatura(){
         return this.nombreAsignatura;
     }
@@ -48,13 +56,23 @@ public class Examen {
     public int getAula(){
         return this.aula;
     }
+    
+    public Fecha getFecha(){
+        return this.fecha;
+    }
+    
+    public Hora getHora(){
+        return this.hora;
+    }
    
     
     //toString
     @Override
     public String toString(){
         return "Nombre de la asignatura: " + this.nombreAsignatura +
-                "Aula: " + this.aula;
+                "\nAula: " + this.aula +
+                "\nFecha: " + this.fecha.mostrarConFormato() +
+                "\nHora: " + this.hora.mostrarConFormato();
     }
     
 }

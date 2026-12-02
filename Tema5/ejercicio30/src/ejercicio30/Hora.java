@@ -23,7 +23,33 @@ public class Hora {
         this.hora = hora;
         this.minuto = minuto;
     }
-    //metodo para mostrar mostrarConFormato  hh:mm
     
+    //metodos
+    //setters y getters
+    public void setHora(int hora){
+        this.hora = hora;
+    }
     
+    public void setMinuto(int minuto){
+        this.minuto = minuto;
+    }
+    
+    public int getHora(){
+        return this.hora;
+    }
+    
+    public int getMinuto(){
+        return this.minuto;
+    }
+    
+    //metodo mostrarConFormato con formato hh:mm
+    public String mostrarConFormato(){
+        return this.hora + ":" + this.minuto;
+    }
+    
+    @Override
+    public String toString(){
+        return "Hora: " + this.hora +
+                "\nMinuto: " + this.minuto;
+    }
 }
