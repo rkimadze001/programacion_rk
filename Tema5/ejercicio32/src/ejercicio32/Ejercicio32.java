@@ -11,7 +11,7 @@ package ejercicio32;
 public class Ejercicio32 {
     
     /**
-     * El metodo recursivo que suma dos valores de devolva resultado
+     * El metodo recursivo que suma dos valores y devolva resultado
      * @param numero1
      * @param numero2
      * @return 
