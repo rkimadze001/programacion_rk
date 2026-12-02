@@ -203,12 +203,18 @@ public class Test {
         System.out.println("Introduzca datos para crear Servidor: ");
         System.out.println("Cantidad de RAM: ");
         servidor3.setCantidadRAM(pedirNumeroEntero());
+        //disco duro
         servidor3.setCapacidadDiscoDuro(pedirDiscoDuro());
+        //CPU
         servidor3.setModeloCPU(pedirModeloCPU());
+        
         System.out.println("Modelo de GPU: ");
         servidor3.setModeloGPU(pedirCadena());
+        //precio
         servidor3.setPrecio(pedirPrecio());
+        //tamanio
         servidor3.setTamanioMonitor(pedirTamanioMonitor());
+        
         System.out.println("Modelo de teclado: ");
         servidor3.setModeloTeclado(pedirCadena());
         System.out.println("Modelo de raton: ");
@@ -219,13 +225,19 @@ public class Test {
         System.out.println("Introduzca datos para crear Portatil: ");
         System.out.println("Cantidad de RAM: ");
         portatil3.setCantidadRAM(pedirNumeroEntero());
+        //discoduro
         portatil3.setCapacidadDiscoDuro(pedirDiscoDuro());
+        //cpu
         portatil3.setModeloCPU(pedirModeloCPU());
+        
         System.out.println("Modelo de GPU: ");
         portatil3.setModeloGPU(pedirCadena());
+        //precio
         portatil3.setPrecio(pedirPrecio());
+        
         System.out.println("Marca: ");
         portatil3.setMarca(pedirCadena());
+        
         System.out.println("Tamaño de pantalla: ");
         portatil3.setTamanioPantalla(pedirNumeroEntero());
         System.out.println("Peso: ");

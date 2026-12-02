@@ -152,7 +152,7 @@ public class Test {
         System.out.println("--- Examen 2 ---");
         Examen examen2 = crearExamen();
         
-        System.out.println("--- Examen 1 ---");
+        System.out.println("--- Examen 3 ---");
         Examen examen3 = crearExamen();
         
         //mostrar los 3 examenes

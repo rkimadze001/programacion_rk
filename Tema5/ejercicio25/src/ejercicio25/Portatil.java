@@ -10,7 +10,6 @@ package ejercicio25;
  * @author ruskakimadze
  */
 public class Portatil extends Ordenador{
-    
     //atributos
     private String marca;
     private int tamanioPantalla;
