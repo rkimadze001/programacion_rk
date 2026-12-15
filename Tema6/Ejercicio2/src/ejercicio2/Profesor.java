@@ -26,8 +26,16 @@ public class Profesor extends Persona{
     //metodos
     //getters y setters
     
+    public void setEspecialidad(String especialidad){
+        this.especialidad = especialidad;
+    }
+
+    public String getEspecialidad() {
+        return especialidad;
+    }
+
     @Override
-    public void saludar(){
+    public void saludar() {
         System.out.println("Hola, soy el profesor "+super.getNombre()+" y soy de la especialidad de "+this.especialidad+".");
     }
     //toString
